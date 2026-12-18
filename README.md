@@ -24,4 +24,4 @@ Download the latest version from [GitHub Releases](https://github.com/tonku321/f
 
 - Intercepts keyboard events with an active `CGEventTap`, which needs Accessibility access
 - Switches input sources on FN press using the Carbon `TISSelectInputSource` API
-- FN never reaches the system: FN + letter types the letter, FN + arrows and FN + Delete act as plain arrows and Delete, FN + F1-F12 keep FN
+- FN never reaches the system: FN + letter types the letter, FN + Delete acts as plain Delete, FN + F1-F12 and FN + arrows (Home, End, Page Up, Page Down) keep FN and leave the input source as it was
